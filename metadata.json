@@ -1,0 +1,5 @@
+{
+  "name": "Astra Security Code Scanner",
+  "description": "An AI-powered security assistant that analyzes code snippets to identify and suggest fixes for common vulnerabilities, helping developers write more secure code.",
+  "requestFramePermissions": []
+}
